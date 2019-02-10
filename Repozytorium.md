@@ -4,3 +4,7 @@ Przykład dla userów. Mam ogólny kontrakt dodający pozycję, aktualizujący, 
 będę potrzebował bardziej wyspecjalizowanych danych (np pobieranie po dacie) - dodaję metodę rozszerzeń gdzie implementuję 
 pobieranie po dacie.
 
+Utworzenie bazy danych:
+Z poziomu HuntRepository najpierw trzeba zrobić migrację: add-migration <nazwa własna migracji>. Jak zakończy się powodzeniem to polecenie update-database (polecenia w PowerShell).
+
+
