@@ -9,7 +9,7 @@ Z poziomu HuntRepository najpierw trzeba zrobić migrację: add-migration <nazwa
 
 Startup.cs
 
-public void ConfigureServices(IServiceCollection services)
+        public void ConfigureServices(IServiceCollection services)
         {
             services.Configure<CookiePolicyOptions>(options =>
             {
